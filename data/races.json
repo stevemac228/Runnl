@@ -51,14 +51,14 @@
     "id": 2,
     "name": "Cinco de Mayo",
     "nickName": "Cinco de Mayo",
-    "date": "2026-05-03",
+    "date": "2027-05-02",
     "startTime": "10:00 AM",
     "distance": 5,
-    "registrationStart": "2025-10-16",
-    "earlyBirdDeadline": "2026-03-16",
-    "earlyBirdCost": "$35.74",
-    "registrationDeadline": "2025-04-30",
-    "registrationCost": "$46.89",
+    "registrationStart": "2025-11-24",
+    "earlyBirdDeadline": "2027-04-03",
+    "earlyBirdCost": "$45.99",
+    "registrationDeadline": "2027-04-29",
+    "registrationCost": "$56.91",
     "fundraiser": true,
     "medal": true,
     "shirt": false,
@@ -69,7 +69,7 @@
     "nLAACertified": false,
     "format": "Fun",
     "terrain": "Gravel",
-    "website": "https://raceroster.com/events/2026/111451/cinco-de-mayo-2026"
+    "website": "https://raceroster.com/events/2027/166865/cinco-de-mayo-2027?utm_id=97758_v0_s00_e0_tv2"
   },
   {
     "id": 3,
@@ -113,11 +113,11 @@
     "reception": true,
     "location": "Paradise",
     "startLineLocation": "Octagon Pond - Paradise",
-    "organization": "PBU",
+    "organization": "Endurance Running NL",
     "nLAACertified": false,
     "format": "Competitive",
     "terrain": "Gravel",
-    "website": "https://www.facebook.com/paradisebackyardultra/"
+    "website": "https://endurance-nl.markdidham.chatgpt.site/paradise-backyard-ultra"
   },
   {
     "id": 5,
@@ -483,8 +483,8 @@
   },
   {
     "id": 20,
-    "name": "Endurotrack 6hr",
-    "nickName": "Endurotrack 6hr",
+    "name": "Pearlgate Enduro Challenge 6hr",
+    "nickName": "Enduro Challenge 6hr",
     "date": "2026-07-25",
     "startTime": "9:00 AM",
     "distance": "\u221e",
@@ -499,16 +499,16 @@
     "reception": false,
     "location": "Mount Pearl",
     "startLineLocation": "Pearlgate Track and Field",
-    "organization": "PBU",
+    "organization": "Endurance Running NL",
     "nLAACertified": false,
     "format": "Competitive",
     "terrain": "Track",
-    "website": "https://my.raceresult.com/396830/info"
+    "website": "https://endurance-nl.markdidham.chatgpt.site/pearlgate-enduro-challenge"
   },
   {
     "id": 21,
-    "name": "Endurotrack 12hr",
-    "nickName": "Endurotrack 12r",
+    "name": "Pearlgate Enduro Challenge 12hr",
+    "nickName": "Enduro Challenge 12hr",
     "date": "2026-07-25",
     "startTime": "9:00 AM",
     "distance": "\u221e",
@@ -523,11 +523,11 @@
     "reception": false,
     "location": "Mount Pearl",
     "startLineLocation": "Pearlgate Track and Field",
-    "organization": "PBU",
+    "organization": "Endurance Running NL",
     "nLAACertified": false,
     "format": "Competitive",
     "terrain": "Track",
-    "website": "https://my.raceresult.com/396830/info"
+    "website": "https://endurance-nl.markdidham.chatgpt.site/pearlgate-enduro-challenge"
   },
   {
     "id": 22,
@@ -653,13 +653,13 @@
     "id": 27,
     "name": "Steep Ultra 50k",
     "nickName": "Steep Ultra",
-    "date": "2026-09-05",
-    "startTime": "8:00 AM",
+    "date": "2027-09-04",
+    "startTime": "7:00 AM",
     "distance": 50,
-    "registrationStart": "2025-11-15",
+    "registrationStart": "2027-01-15",
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
-    "registrationDeadline": "2026-08-15",
+    "registrationDeadline": null,
     "registrationCost": "$85.00",
     "fundraiser": false,
     "medal": false,
@@ -670,19 +670,20 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://www.steepultra.com/"
   },
   {
     "id": 28,
     "name": "Steep Ultra 100k",
     "nickName": "Steep Ultra",
-    "date": "2026-09-05",
-    "startTime": "6:00 AM",
+    "date": "2027-09-04",
+    "startTime": "5:00 AM",
     "distance": 100,
-    "registrationStart": "2025-11-15",
+    "registrationStart": "2027-01-15",
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
-    "registrationDeadline": "2026-08-15",
+    "registrationDeadline": null,
     "registrationCost": "$120.00",
     "fundraiser": false,
     "medal": false,
@@ -693,7 +694,8 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://www.steepultra.com/"
   },
   {
     "id": 29,
@@ -716,7 +718,8 @@
     "organization": "ANE",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/USR/"
   },
   {
     "id": 30,
@@ -739,7 +742,8 @@
     "organization": "ANE",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/USR/"
   },
   {
     "id": 31,
@@ -762,7 +766,8 @@
     "organization": "ANE",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/USR/"
   },
   {
     "id": 32,
@@ -785,7 +790,8 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://damnabletrail.com/festival/"
   },
   {
     "id": 33,
@@ -808,7 +814,8 @@
     "organization": "Town of CBS",
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Gravel"
+    "terrain": "Gravel",
+    "website": "https://www.conceptionbaysouth.ca/trailway-trek-half-marathon/"
   },
   {
     "id": 34,
@@ -855,7 +862,8 @@
     "organization": "Town of Bay Roberts",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": null
+    "terrain": null,
+    "website": "https://www.facebook.com/events/bay-roberts-nl-canada-newfoundland-and-labrador/carved-by-the-sea-road-race/1028747626530436/"
   },
   {
     "id": 36,
@@ -998,7 +1006,8 @@
     "organization": "Easter Seals NL",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": null
   },
   {
     "id": 42,
@@ -1021,19 +1030,20 @@
     "organization": "Easter Seals NL",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": null
   },
   {
     "id": 43,
     "name": "ECT 15",
     "nickName": "ECT 15",
-    "date": "2026-10-03",
+    "date": "2027-10-02",
     "startTime": "9:00 AM",
     "distance": 15,
-    "registrationStart": "2026-02-01",
+    "registrationStart": null,
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
-    "registrationDeadline": "2026-10-03",
+    "registrationDeadline": "2027-10-023",
     "registrationCost": "$35.00",
     "fundraiser": false,
     "medal": false,
@@ -1044,7 +1054,8 @@
     "organization": "Don / Outfitters",
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://ultrasignup.com/register.aspx?did=145661"
   },
   {
     "id": 44,
@@ -1067,7 +1078,8 @@
     "organization": "PRC",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.paradiserunningclub.com/racesevents/turkeytea10k"
   },
   {
     "id": 45,
@@ -1090,7 +1102,8 @@
     "organization": "Cancer Society",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.facebook.com/RunfortheCureStJohns"
   },
   {
     "id": 46,
@@ -1113,19 +1126,20 @@
     "organization": "Janeway / RBC",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.rbcraceforthekids.com/"
   },
   {
     "id": 47,
     "name": "ECT 50%",
     "nickName": "ECT 50%",
-    "date": "2026-10-10",
+    "date": "2029-10-09",
     "startTime": "9:00 AM",
     "distance": 21.1,
-    "registrationStart": "2026-02-01",
+    "registrationStart": null,
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
-    "registrationDeadline": "2026-10-10",
+    "registrationDeadline": "2029-10-09",
     "registrationCost": "$40.00",
     "fundraiser": false,
     "medal": false,
@@ -1136,14 +1150,15 @@
     "organization": "Don / Outfitters",
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://ultrasignup.com/register.aspx?did=145664"
   },
   {
     "id": 48,
     "name": "Trapline Marathon 5k",
     "nickName": "Trapline 5k",
-    "date": "2026-10-11",
-    "startTime": null,
+    "date": "2027-10-10",
+    "startTime": "11:30 AM",
     "distance": 5,
     "registrationStart": null,
     "earlyBirdDeadline": null,
@@ -1159,14 +1174,15 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": null
+    "terrain": null,
+    "website": "https://www.traplinemarathon.com/"
   },
   {
     "id": 49,
     "name": "Trapline Marathon 10k",
     "nickName": "Trapline 10k",
-    "date": "2026-10-11",
-    "startTime": null,
+    "date": "2027-10-10",
+    "startTime": "11:00 AM",
     "distance": 10,
     "registrationStart": null,
     "earlyBirdDeadline": null,
@@ -1182,14 +1198,15 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": null
+    "terrain": null,
+    "website": "https://www.traplinemarathon.com/"
   },
   {
     "id": 50,
     "name": "Trapline Marathon Half",
     "nickName": "Trapline Half",
-    "date": "2026-10-11",
-    "startTime": null,
+    "date": "2027-10-10",
+    "startTime": "10:00 AM",
     "distance": 21.1,
     "registrationStart": null,
     "earlyBirdDeadline": null,
@@ -1205,14 +1222,15 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": null
+    "terrain": null,
+    "website": "https://www.traplinemarathon.com/"
   },
   {
     "id": 51,
     "name": "Trapline Marathon",
     "nickName": "Trapline Marathon",
-    "date": "2026-10-11",
-    "startTime": null,
+    "date": "2027-10-10",
+    "startTime": "8:00 AM",
     "distance": 42.2,
     "registrationStart": null,
     "earlyBirdDeadline": null,
@@ -1228,7 +1246,8 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": null
+    "terrain": null,
+    "website": "https://www.traplinemarathon.com/"
   },
   {
     "id": 52,
@@ -1251,16 +1270,17 @@
     "organization": "ANE",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "http://www.capetocabot.com"
   },
   {
     "id": 53,
     "name": "ECT 50",
     "nickName": "ECT 50",
-    "date": "2026-10-24",
+    "date": "2076-10-23",
     "startTime": "7:35 AM",
     "distance": 49.45,
-    "registrationStart": "2026-03-16",
+    "registrationStart": "2026-03-18",
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
     "registrationDeadline": null,
@@ -1271,11 +1291,12 @@
     "reception": true,
     "location": "Flatrock",
     "startLineLocation": "Flatrock",
-    "organization": null,
+    "organization": "Don / Outfitters",
     "nLAACertified": false,
     "format": "Competitive",
     "terrain": "Trail",
     "hasElevationChart": true,
+    "website": "https://ultrasignup.com/register.aspx?did=145652",
     "elevationAidStations": [
       {
         "name": "Flatrock Aid Station",
@@ -1349,20 +1370,21 @@
     "organization": "Running Room / NL Events",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://raceroster.com/events/2026/114608/spooky-sprint-2026"
   },
   {
     "id": 55,
     "name": "Giv'er on the River Fun Run 5k",
     "nickName": "Giv'er on the River 5k",
     "date": "2025-10-26",
-    "startTime": null,
+    "startTime": "9:15 AM",
     "distance": 5,
     "registrationStart": null,
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
     "registrationDeadline": null,
-    "registrationCost": "$40.25",
+    "registrationCost": "$35.00",
     "fundraiser": false,
     "medal": true,
     "shirt": true,
@@ -1372,7 +1394,8 @@
     "organization": "Town of CBS",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Gravel"
+    "terrain": "Gravel",
+    "website": "https://www.conceptionbaysouth.ca/events/giver-on-the-river/"
   },
   {
     "id": 56,
@@ -1391,7 +1414,7 @@
     "shirt": false,
     "reception": false,
     "location": "Mount Pearl",
-    "startLineLocation": "Niels Pond - Paradise",
+    "startLineLocation": "Dominion - Paradise",
     "organization": "Stride Running NL",
     "nLAACertified": true,
     "format": "Competitive",
@@ -1419,7 +1442,8 @@
     "organization": "Running Room",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Gravel"
+    "terrain": "Gravel",
+    "website": "https://raceroster.com/events/2026/114435/mummers-run-2026"
   },
   {
     "id": 58,
@@ -1442,19 +1466,20 @@
     "organization": "Tanya Joy",
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://joyrun.ca/run/ultramarathon/"
   },
   {
     "id": 60,
     "name": "Run From Away Marathon",
     "nickName": "RFA Marathon",
-    "date": "2026-05-23",
+    "date": "2027-05-29",
     "startTime": "10:00 AM",
     "distance": 42.2,
-    "registrationStart": "2025-09-13",
-    "earlyBirdDeadline": "2026-01-03",
+    "registrationStart": null,
+    "earlyBirdDeadline": "2026-12-23",
     "earlyBirdCost": 90,
-    "registrationDeadline": "2026-05-13",
+    "registrationDeadline": "2027-04-30",
     "registrationCost": "$125.00",
     "fundraiser": false,
     "medal": true,
@@ -1465,19 +1490,20 @@
     "organization": "YQX Run Club",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
   },
   {
     "id": 61,
     "name": "Run From Away Half Marathon",
     "nickName": "RFA Half",
-    "date": "2026-05-23",
+    "date": "2027-05-29",
     "startTime": "10:00 AM",
     "distance": 21.1,
-    "registrationStart": "2025-09-13",
-    "earlyBirdDeadline": "2026-01-03",
+    "registrationStart": null,
+    "earlyBirdDeadline": "2026-12-23",
     "earlyBirdCost": 70,
-    "registrationDeadline": "2026-05-13",
+    "registrationDeadline": "2027-04-30",
     "registrationCost": "$110",
     "fundraiser": false,
     "medal": true,
@@ -1488,19 +1514,20 @@
     "organization": "YQX Run Club",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
   },
   {
     "id": 62,
     "name": "Run From Away 5k",
     "nickName": "RFA 5k",
-    "date": "2026-05-23",
+    "date": "2027-05-29",
     "startTime": "10:00 AM",
     "distance": 5,
-    "registrationStart": "2025-09-13",
-    "earlyBirdDeadline": "2026-01-03",
+    "registrationStart": null,
+    "earlyBirdDeadline": "2026-12-23",
     "earlyBirdCost": 40,
-    "registrationDeadline": "2026-05-13",
+    "registrationDeadline": "2027-04-30",
     "registrationCost": "$45.00",
     "fundraiser": false,
     "medal": true,
@@ -1511,7 +1538,8 @@
     "organization": "YQX Run Club",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
   },
   {
     "id": 63,
@@ -1534,7 +1562,8 @@
     "organization": "ANE",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/Mile/"
   },
   {
     "id": 64,
@@ -1557,7 +1586,9 @@
     "organization": "ANE",
     "nLAACertified": false,
     "format": "Fun Run",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/Mile/"
+
   },
   {
     "id": 66,
@@ -1580,7 +1611,8 @@
     "organization": "ANE",
     "nLAACertified": true,
     "format": "Competitive",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/USR/"
   },
   {
     "id": 67,
@@ -1603,7 +1635,8 @@
     "organization": "ANE",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/USR/"
   },
   {
     "id": 68,
@@ -1626,7 +1659,8 @@
     "organization": "ANE",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.athleticsnortheast.com/USR/"
   },
   {
     "id": 69,
@@ -1649,7 +1683,8 @@
     "organization": "YQX Run Club",
     "nLAACertified": true,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
   },
   {
     "id": 70,
@@ -1672,19 +1707,20 @@
     "organization": "YQX Run Club",
     "nLAACertified": true,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
   },
   {
     "id": 71,
     "name": "Steep Ultra 50k Relay",
     "nickName": "Steep Ultra",
-    "date": "2026-09-05",
-    "startTime": "7:00 AM",
+    "date": "2027-09-04",
+    "startTime": "8:00 AM",
     "distance": 12.5,
-    "registrationStart": "2025-11-15",
+    "registrationStart": "2027-01-15",
     "earlyBirdDeadline": null,
     "earlyBirdCost": null,
-    "registrationDeadline": "2026-08-15",
+    "registrationDeadline": null,
     "registrationCost": "$175.00",
     "fundraiser": false,
     "medal": false,
@@ -1695,7 +1731,8 @@
     "organization": null,
     "nLAACertified": false,
     "format": "Competitive",
-    "terrain": "Trail"
+    "terrain": "Trail",
+    "website": "https://www.steepultra.com/"
   },
   {
     "id": 72,
@@ -1718,7 +1755,8 @@
     "organization": "Running Room / NL Events",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://raceroster.com/events/2026/114654/vocm-cares-canada-day-5k"
   },
   {
     "id": 73,
@@ -1741,7 +1779,8 @@
     "organization": "Cancer Society",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://support.cancer.ca/site/PageServer?pagename=RFTC_NW_home&s_locale=en_CA"
   },
   {
     "id": 74,
@@ -1764,7 +1803,8 @@
     "organization": "Janeway / RBC",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Road"
+    "terrain": "Road",
+    "website": "https://support.cancer.ca/site/PageServer?pagename=RFTC_NW_home&s_locale=en_CA"
   },
   {
     "id": 75,
@@ -1788,12 +1828,13 @@
     "organization": "Town of CBS",
     "nLAACertified": false,
     "format": "Fun",
-    "terrain": "Gravel"
+    "terrain": "Gravel",
+    "website": "https://www.conceptionbaysouth.ca/events/giver-on-the-river/"
   },
-    {
+  {
     "id": 76,
-    "name": "Endurotrack 4hr",
-    "nickName": "Endurotrack 4hr",
+    "name": "Pearlgate Enduro Chellenge 4hr",
+    "nickName": "Enduro Challenge 4hr",
     "date": "2026-07-25",
     "startTime": "4:00 PM",
     "distance": "\u221e",
@@ -1808,10 +1849,202 @@
     "reception": false,
     "location": "Mount Pearl",
     "startLineLocation": "Pearlgate Track and Field",
-    "organization": "PBU",
+    "organization": "Endurance Running NL",
     "nLAACertified": false,
     "format": "Competitive",
     "terrain": "Track",
-    "website": "https://my.raceresult.com/396830/info"
+    "website": "https://endurance-nl.markdidham.chatgpt.site/pearlgate-enduro-challenge"
+  },
+  {
+    "id": 77,
+    "name": "NL Trailway Ultra Series 50k",
+    "nickName": "Trailway 50k",
+    "date": "2027-07-17",
+    "startTime": "10:30 AM",
+    "distance": 50,
+    "registrationStart": null,
+    "earlyBirdDeadline": null,
+    "earlyBirdCost": null,
+    "registrationDeadline": null,
+    "registrationCost": null,
+    "fundraiser": true,
+    "medal": false,
+    "shirt": false,
+    "reception": false,
+    "location": "Claranville",
+    "startLineLocation": null,
+    "organization": "Endurance Running NL",
+    "nLAACertified": false,
+    "format": "Competitive",
+    "terrain": "Gravel",
+    "website": "https://endurance-nl.markdidham.chatgpt.site/nl-trailway-ultra-series"
+  },
+  {
+    "id": 78,
+    "name": "NL Trailway Ultra Series 100k",
+    "nickName": "Trailway 100k",
+    "date": "2027-07-17",
+    "startTime": "10:15 AM",
+    "distance": 100,
+    "registrationStart": null,
+    "earlyBirdDeadline": null,
+    "earlyBirdCost": null,
+    "registrationDeadline": null,
+    "registrationCost": null,
+    "fundraiser": true,
+    "medal": false,
+    "shirt": false,
+    "reception": false,
+    "location": "Claranville",
+    "startLineLocation": null,
+    "organization": "Endurance Running NL",
+    "nLAACertified": false,
+    "format": "Competitive",
+    "terrain": "Gravel",
+    "website": "https://endurance-nl.markdidham.chatgpt.site/nl-trailway-ultra-series"
+  },
+  {
+    "id": 79,
+    "name": "NL Trailway Ultra Series 100m",
+    "nickName": "Trailway 100m",
+    "date": "2027-07-17",
+    "startTime": "10:00 AM",
+    "distance": 167,
+    "registrationStart": null,
+    "earlyBirdDeadline": null,
+    "earlyBirdCost": null,
+    "registrationDeadline": null,
+    "registrationCost": null,
+    "fundraiser": true,
+    "medal": false,
+    "shirt": false,
+    "reception": false,
+    "location": "Claranville",
+    "startLineLocation": null,
+    "organization": "Endurance Running NL",
+    "nLAACertified": false,
+    "format": "Competitive",
+    "terrain": "Gravel",
+    "website": "https://endurance-nl.markdidham.chatgpt.site/nl-trailway-ultra-series"
+  },
+  {
+    "id": 80,
+    "name": "Fill the Shelves 4",
+    "nickName": "Fill the Shelves 4",
+    "date": "2026-11-07",
+    "startTime": "10:00 AM",
+    "distance": "\u221e",
+    "registrationStart": null,
+    "earlyBirdDeadline": null,
+    "earlyBirdCost": null,
+    "registrationDeadline": null,
+    "registrationCost": null,
+    "fundraiser": true,
+    "medal": false,
+    "shirt": false,
+    "reception": false,
+    "location": "Paradise",
+    "startLineLocation": "Neils Pond - Paradise",
+    "organization": "Endurance Running NL",
+    "nLAACertified": false,
+    "format": "Competitive",
+    "terrain": "Gravel",
+    "website": "https://endurance-nl.markdidham.chatgpt.site/fill-the-shelves-4"
+  },
+  {
+    "id": 81,
+    "name": "Santa Fun Run 1k",
+    "nickName": "Santa Fun Run 1k",
+    "date": "2026-11-29",
+    "startTime": "2:00 PM",
+    "distance": 1,
+    "registrationStart": null,
+    "earlyBirdDeadline": null,
+    "earlyBirdCost": null,
+    "registrationDeadline": null,
+    "registrationCost": null,
+    "fundraiser": false,
+    "medal": true,
+    "shirt": false,
+    "reception": false,
+    "location": "Gander",
+    "startLineLocation": null,
+    "organization": "YQX Run Club",
+    "nLAACertified": true,
+    "format": "Fun",
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
+  },
+  {
+    "id": 81,
+    "name": "Santa Fun Run 5k",
+    "nickName": "Santa Fun Run 5k",
+    "date": "2026-11-29",
+    "startTime": "2:20 PM",
+    "distance": 5,
+    "registrationStart": null,
+    "earlyBirdDeadline": null,
+    "earlyBirdCost": null,
+    "registrationDeadline": null,
+    "registrationCost": null,
+    "fundraiser": false,
+    "medal": true,
+    "shirt": false,
+    "reception": false,
+    "location": "Gander",
+    "startLineLocation": null,
+    "organization": "YQX Run Club",
+    "nLAACertified": true,
+    "format": "Fun",
+    "terrain": "Road",
+    "website": "https://www.yqxrc.ca/"
+  },
+  {
+    "id": 82,
+    "name": "Hop for Wishes",
+    "nickName": "Hop for Wishes",
+    "date": "2027-04-18",
+    "startTime": "11:00 AM",
+    "distance": 5,
+    "registrationStart": "2026-11-08",
+    "earlyBirdDeadline": "2027-03-20",
+    "earlyBirdCost": "$45.51",
+    "registrationDeadline": "2027-04-13",
+    "registrationCost": "$56.31",
+    "fundraiser": true,
+    "medal": true,
+    "shirt": false,
+    "reception": false,
+    "location": "St.Johns",
+    "startLineLocation": "Bowring Park",
+    "organization": "Running Room / NL Events",
+    "nLAACertified": false,
+    "format": "Fun",
+    "terrain": "Road",
+    "website": "https://raceroster.com/events/2027/166200/hop-for-wishes?utm_id=97758_v0_s00_e0_tv2"
+  },
+  {
+    "id": 83,
+    "name": "Resolution Run",
+    "nickName": "Resolution Run",
+    "date": "2027-01-01",
+    "startTime": "11:00 AM",
+    "distance": 5,
+    "registrationStart": "2026-01-26",
+    "earlyBirdDeadline": "2026-12-19",
+    "earlyBirdCost": "$45.61",
+    "registrationDeadline": "2026-12-26",
+    "registrationCost": "$61.70",
+    "fundraiser": true,
+    "medal": true,
+    "shirt": false,
+    "reception": false,
+    "location": "St.Johns",
+    "startLineLocation": "Bowring Park",
+    "organization": "Running Room / NL Events",
+    "nLAACertified": false,
+    "format": "Fun",
+    "terrain": "Road",
+    "website": "https://raceroster.com/events/2027/166200/hop-for-wishes?utm_id=97758_v0_s00_e0_tv2"
   }
 ]
